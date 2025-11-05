@@ -78,18 +78,18 @@ Use **open data** to simulate what F1 does with AWS at smaller scale.
 
 ### ☁️ Step 4 — Explain the AWS Cloud Architecture
 **Architecture Flow:**
-F1 Car Sensors
-↓
-AWS Edge Gateway / Trackside Data Center
-↓
-Amazon Kinesis – real-time data ingestion
-↓
-AWS Lambda / AWS Glue – data processing & transformation
-↓
-Amazon S3 – raw & processed data lake
-↓
-Amazon SageMaker – ML model training & prediction
-↓
+F1 Car Sensors<br>
+↓<br>
+AWS Edge Gateway / Trackside Data Center<br>
+↓<br>
+Amazon Kinesis – real-time data ingestion<br>
+↓<br>
+AWS Lambda / AWS Glue – data processing & transformation<br>
+↓<br>
+Amazon S3 – raw & processed data lake<br>
+↓<br>
+Amazon SageMaker – ML model training & prediction<br>
+↓<br>
 Amazon QuickSight – visualization for broadcasters & apps
 
 **Deliverable:**  
@@ -158,5 +158,6 @@ By the end of the project, you will have:
 - Presented a mini-analysis proving your grasp of **telemetry-driven insights**.
 
 ---
+
 
 *Created for the Data Analytics Mini-Project – Formula 1 × AWS Case Study.*
